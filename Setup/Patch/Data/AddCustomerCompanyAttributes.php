@@ -30,7 +30,7 @@ class AddCustomerCompanyAttributes implements DataPatchInterface
 
     public function apply()
     {
-        $this->createAttribute( 'bc_customer_no', 'BC Customer Number', 'varchar', 'text', 300, false, '', true);
+        $this->createAttribute('bc_customer_no', 'BC Customer Number', 'varchar', 'text', 300);
         $this->createAttribute('bc_company_name', 'Company Name', 'varchar', 'text', 305);
         $this->createAttribute('bc_customer_price_group', 'Customer Price Group', 'varchar', 'text', 310);
         $this->createAttribute('bc_customer_discount_group', 'Customer Discount Group', 'varchar', 'text', 311);
